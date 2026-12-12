@@ -44,4 +44,4 @@ Projeto prático desenvolvido em Java, aplicando:
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cassio-fernando-08546a138/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cassio-fernando-gon%C3%A7alves-08546a138/)
